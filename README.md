@@ -13,7 +13,7 @@ UCF Crime 101 https://www.crcv.ucf.edu/research/real-world-anomaly-detection-in-
  
 UTIC: https://www.utic.go.kr/guide/utisRefCctv.do
 
-![UTIC]()
+![UTIC](https://github.com/ikwak2/ORV/blob/a93ca4b50bcb6fc17d07fb53bcf44e133191ca9f/main/assets/UTIC.gif)
 
 --------------------------------------------
 
@@ -50,4 +50,4 @@ python train.py
 
 ## Visualization
 We provide attention rollout visualization results.
-![Attention_rollout]()
+![Attention_rollout](https://github.com/ikwak2/ORV/blob/a93ca4b50bcb6fc17d07fb53bcf44e133191ca9f/main/assets/Attention_rollout.png)
