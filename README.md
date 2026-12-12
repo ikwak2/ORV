@@ -9,7 +9,7 @@ This repository implements a real-time CCTV-based accident detection system usin
 
 CADP data: https://ankitshah009.github.io/accident_forecasting_traffic_camera
 
-UCF Crime 101 https://www.crcv.ucf.edu/research/real-world-anomaly-detection-in-surveillance-videos/
+UCF-Crime: https://www.crcv.ucf.edu/research/real-world-anomaly-detection-in-surveillance-videos/
  
 UTIC: https://www.utic.go.kr/guide/utisRefCctv.do
 
